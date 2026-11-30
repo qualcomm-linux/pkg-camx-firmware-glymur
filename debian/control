@@ -12,6 +12,9 @@ Vcs-Git: https://github.com/qualcomm-linux/pkg-camx-firmware-glymur.git
 
 Package: camx-firmware-glymur
 Architecture: arm64
+Provides:
+ camxfirmware-mahua (= ${binary:Version}),
+ camxfirmware-kalambo (= ${binary:Version})
 Depends:
  ${misc:Depends},
 Description: Qualcomm CamX camera stack firmware package

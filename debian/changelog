@@ -1,8 +1,8 @@
-camx-firmware-glymur (1.0.2-0qli+staging1~bpo13+2~) UNRELEASED; urgency=medium
+camx-firmware-glymur (1.0.37+resolute-1) UNRELEASED; urgency=medium
 
-  * Unreleased changes
+  * New upstream release (261127)
 
- -- Debusine Action GitHub Bot <noreply@bot.invalid>  Wed, 29 Jul 2026 08:15:47 +0000
+ -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Sun, 29 Nov 2026 15:57:45 +0530
 
 camx-firmware-glymur (1.0.2-0qli+staging1~bpo13+1) trixie; urgency=medium
 
