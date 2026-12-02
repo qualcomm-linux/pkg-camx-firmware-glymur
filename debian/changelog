@@ -1,8 +1,9 @@
-camx-firmware-glymur (1.0.2-0qli2~bpo13+1~) UNRELEASED; urgency=medium
+camx-firmware-glymur (1.0.2-0qli2~bpo13+1) trixie; urgency=medium
 
+  [ Agathe Porte ]
   * Rebuild for trixie.
 
- -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Wed, 02 Dec 2026 15:26:02 +0000
+ -- Debusine Action Bot <noreply@bot.invalid>  Wed, 02 Dec 2026 15:27:20 +0000
 
 camx-firmware-glymur (1.0.2-0qli2) forky; urgency=medium
 
