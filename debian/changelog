@@ -1,6 +1,7 @@
 camx-firmware-glymur (1.0.2-0qli2~) UNRELEASED; urgency=medium
 
-  * Debian metadata update.
+  * d/watch: narrow search query to camxfirmware_
+  * d/control: add provides camx-firmware-mahua & camx-firmware-kalambo
 
  -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Mon, 01 Dec 2026 00:00:00 +0530
 
